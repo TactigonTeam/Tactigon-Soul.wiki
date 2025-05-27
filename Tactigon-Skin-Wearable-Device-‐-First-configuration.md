@@ -24,11 +24,11 @@ Configuration Steps:
 
 2.	Connect the Tactigon Docking Station to one of your PC’s USB ports.
 3.	Place the Tactigon Skin inside the Tactigon Docking Station.
-4.	Download the application from GitHub by following the link
+4.	Download the application from GitHub by following the link:
 
-        1.	[Windows 10/11](https://github.com/TactigonTeam/Tactigon-OS/releases/tag/san-diego-5.0.0.13)
+>[Windows 10/11](https://github.com/TactigonTeam/Tactigon-OS/releases/tag/san-diego-5.0.0.13)
 
-        2.	[MacOS](https://github.com/TactigonTeam/Tactigon-OS/releases/download/san-diego/tactigon_app.v5.0.0.12-macsilicon.zip)
+>[MacOS](https://github.com/TactigonTeam/Tactigon-OS/releases/download/san-diego/tactigon_app.v5.0.0.12-macsilicon.zip)
 
 5.	Launch Tactigon App. The software will show message about the status of battery and will make you wait until 75% is reached
 
