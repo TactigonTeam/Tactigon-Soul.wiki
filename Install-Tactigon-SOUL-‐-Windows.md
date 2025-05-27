@@ -12,6 +12,11 @@
 
 In this section, you will go through every step to install the Tactigon OS App on Windows.
 
+### Supported Operating System
+
+- Windows 10 x86-64 CPU with AVX/FMA
+- Windows 11 x86-64 CPU with AVX/FMA
+
 ### Limitations
 
  - Cannot edit configurations if not in DEBUG mode
