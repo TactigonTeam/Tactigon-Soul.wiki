@@ -12,8 +12,6 @@
 
 In this section, you will go through every step to install the Tactigon OS App on Windows.
 
-## Installation Step
-
 ### Limitations
 
  - Cannot edit configurations if not in DEBUG mode
@@ -29,5 +27,23 @@ In this section, you will go through every step to install the Tactigon OS App o
 - Tactigon Skin touch calibration
 - Tactigon Skin battery calibration
 
+---
+## Installation Step
 
+1. The first step is downloading the application from GitHub by following the [link](https://github.com/TactigonTeam/Tactigon-Soul/releases/tag/latest) to latest version.
+ 
+    ![immagine](https://github.com/user-attachments/assets/c3392dd2-1925-493a-8289-01aed7b64567)
 
+2. Open the folder where you saved the zip file and right click on the zip file and select "Extract All..." from the context menu.
+
+    ![immagine](https://github.com/user-attachments/assets/bbf283b7-9b3f-43c8-9045-9964d1040b56)
+
+3. Choose a destination folder where you want to extracted files to be saved. You can use the default location or select a new location. in this guide, we will extract the files in the same location which is Downloads folder.
+
+4. Once you open the application folder, look for an installer file named tactigon_app.exe and double click on the application and launch the Tactigon App.
+
+    ![immagine](https://github.com/user-attachments/assets/50fd5a80-a7d9-4661-9ddd-2c1ad6951782)
+
+5. By following these steps, you should be able to download, extract, and install the application from a ZIP file on a Windows computer successfully. 
+
+    ![immagine](https://github.com/user-attachments/assets/6fcb46f7-2e67-415e-915e-4fb9b6db2f13) 
