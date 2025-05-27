@@ -9,8 +9,6 @@
 
 # First configuration
 
-## Summary
-
 In this section, you will go through every step to connect your Tactigon Skin wearable device for the first time.
 
 ## Configuration Steps
