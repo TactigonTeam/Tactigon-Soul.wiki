@@ -62,7 +62,7 @@ In this section explains how to download and install the Android app required to
 
 Download with your android smartphone the latest version of wearable device firmware
 
-Link : 
+Latest Version : 5.0.7.2 
 
 ## Downloading the App for Updates 
 
