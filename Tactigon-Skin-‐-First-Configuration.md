@@ -1,11 +1,15 @@
 
 ![immagine](https://github.com/user-attachments/assets/df8e76ab-4461-47c4-991c-cf6caffaafc6)
 
-**Document Release**: 1.0.0 26 Jul 2024 - first version
+**Document Release**: 
+* 1.0.1 08 Aug 2024 - add new link Tactigon Soul 5.0.0.13
+* 1.0.0 26 Jul 2024 - first version
 
-**Document Release**: 1.0.1 08 Aug 2024 - add new link Tactigon Soul 5.0.0.13
 
-**Document scope**: Configuration Steps
+**Document scope**: 
+
+This document outlines the procedures required to download, configure, and use a mobile application for updating and managing a specific device. It also includes guidance on how to perform firmware updates via the app and recommends reliable barcode scanning tools when needed. The aim is to ensure a straightforward and secure process that can be followed even by users with minimal technical background.
+[aggiungere il resto]
 
 # First configuration
 
