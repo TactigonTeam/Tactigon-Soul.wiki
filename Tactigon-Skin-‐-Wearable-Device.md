@@ -129,8 +129,21 @@ and locate the firmware file previously saved on your smartphone. Then, tap the 
 
 Wait without moving or touching the device until the update is complete and the confirmation message appears.
 
+# How Reboot your Device 
 
+To reboot the device, insert a pin or paperclip into the reboot button hole. The device will shut down and restart automatically without losing any settings or data.
 
+![immagine](https://github.com/user-attachments/assets/00587db8-124b-4018-ab97-332af939d779)
+
+# How to read the Device MAC Address
+
+To know the MAC address of your device, you can scan the QR code located on the red label attached to the device.
+This code contains information such as the MAC address and serial number.
+There are many free apps available to scan QR codes. One of the easiest to use is QR Scanner, 
+
+![immagine](https://github.com/user-attachments/assets/3f23b725-eda8-4bb6-b1af-76f79e0805a8)
+
+available for both Android and iOS devices.
 
 
 
