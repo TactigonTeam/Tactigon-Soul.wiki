@@ -8,7 +8,7 @@
 
 **Document scope**: 
 
-This document outlines the procedures required to download, configure, and use a mobile application for updating and managing a specific device. It also includes guidance on how to perform firmware updates via the app and recommends reliable barcode scanning tools when needed. The aim is to ensure a straightforward and secure process that can be followed even by users with minimal technical background.
+This document outlines the procedures required to download, configure, and use a mobile application for updating and managing a specific device and configure the Tactigon Skin with Tactigon SOUL. It also includes guidance on how to perform firmware updates via the app and recommends reliable barcode scanning tools when needed. The aim is to ensure a straightforward and secure process that can be followed even by users with minimal technical background.
 [aggiungere il resto]
 
 # First configuration
