@@ -2,7 +2,7 @@ Welcome to the Tactigon-Soul wiki!
 
 # Content
 - [1. Tactigon Skin - Wearable Device](https://github.com/TactigonTeam/Tactigon-Soul/wiki/Tactigon-Skin-%E2%80%90-Wearable-Device)  
-- [2. Install Tactigon Soul - Windows](https://github.com/TactigonTeam/Tactigon-Soul/wiki/Install-Tactigon-SOUL-%E2%80%90-Windows)
+- [2. Install Tactigon Soul - Windows](https://github.com/TactigonTeam/Tactigon-Soul/wiki/3.-Install-Tactigon-SOUL-%E2%80%90-Windows)
 - [3. Install Tactigon Soul - MacOS](https://github.com/TactigonTeam/Tactigon-Soul/wiki/Install-Tactigon-SOUL-%E2%80%90-MacOS)
 - [4. Tactigon Soul App permissions - MacOS](https://github.com/TactigonTeam/Tactigon-Soul/wiki/Tactigon-SOUL-App-permissions%E2%80%90-MacOS)
 - [5. Tactigon Soul - Video YouTube](https://github.com/TactigonTeam/Tactigon-Soul/wiki/Tactigon-SOUL-%E2%80%90-VIDEO-YouTube)
