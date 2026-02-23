@@ -70,4 +70,6 @@ Once you have entered the specific app screen, in order to use the Tactigon Skin
 
 ## 4.4 Back to Home
 
-You can return to the Home screen at any time to select another application or repeat a tutorial.
+Returning to the Tactigon Soul home screen will automatically disable the connection between Tactigon Skin and the app you were previously using.
+
+![Registrazione2026-02-23135133-ezgif com-optimize](https://github.com/user-attachments/assets/be9b7f1f-4f54-4300-ab45-33de8b18e52c)
