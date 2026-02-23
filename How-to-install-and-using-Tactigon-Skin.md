@@ -61,7 +61,12 @@ These tutorials guide the user through the main features of the system.
 
 ## 4.3 Go to Home and select an app
 
-From the Home screen, you can view the available applications. Click on one of the apps to start using Tactigon and explore its features.
+Once you have entered the specific app screen, in order to use the Tactigon Skin associated with that specific app, you must flag it using the icon to the left of the app name.
+
+
+![Registrazione2026-02-23140032-ezgif com-optimize](https://github.com/user-attachments/assets/80d987e2-6615-4f9a-bfa7-46f2e0eb2c67)
+
+
 
 ## 4.4 Back to Home
 
